@@ -8,5 +8,5 @@ Static landing page for **Versalo**, a fictional product that translates Shopify
 On a valid signup the page runs `window.dataLayer.push({event: "generate_lead", plan: "starter"})` and shows a success message without reloading.
 
 ## Deploy
-Any static host works (Netlify, Vercel, GitHub Pages, Cloudflare Pages). If the live URL is not
-`https://versalo-landing.netlify.app/`, change the canonical, `og:url` and `og:image` URLs in `index.html`.
+Any static host works (Netlify, Vercel, GitHub Pages, Cloudflare Pages). Live at https://conveythis.vercel.app/. If the live URL changes from
+`https://conveythis.vercel.app/`, change the canonical, `og:url` and `og:image` URLs in `index.html`.
